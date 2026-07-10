@@ -37,3 +37,5 @@ python gui.py
 
 ## Author
 Shamithri Gowravarapu
+Manusree Eerla 
+Srija Duddala
